@@ -25,4 +25,7 @@ Concrètement, ma cliente visualise le projet sous forme de dashboard et il doit
 * Il doit pouvoir montrer les performances du site.
 * Si possible intégré un système de notification afin d'être à jour partout.
 * Permettre l'accès sur des moniteurs distincts avec des fonctions différentes et permettre de régler les problèmes du site via le terminal.
-* La base du programme doit être fait de préférence avec le langage python afin que le client puisse effectuer la maintenance, le debug et l'amélioration de l'outil par elle-même
+
+
+## Contrainte(s)?
+* La base du programme doit être fait de préférence avec le langage python afin que ma cliente puisse effectuer la maintenance, le debug et l'amélioration de l'outil par elle-même
