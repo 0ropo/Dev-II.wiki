@@ -16,7 +16,7 @@ Moi Weili Zheng serai le prestataire de ce projet.
 
 L'utilisateur de l'outil est ma cliente, c'est une professionnelle ayant une solide expérience dans le domaine de l'informatique. Il sera utilisé a des fins personnelles.
 
-## Les fonctions requises
+## Les fonctions que l'outil doit remplir
 
 Concrètement, la cliente visualise le projet sous forme de dashboard et il doit avoir les fonctionnalités suivantes : 
 * L'outil doit pouvoir centraliser les sites web crées et les afficher sous forme de liste. 
