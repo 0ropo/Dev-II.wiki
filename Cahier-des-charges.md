@@ -1,11 +1,22 @@
-Voici la rédaction du cahier des charges. 
+# Cahier des charges
+
+## Objectif du Projet
+
+Le projet a pour objectif de développer un outil de gestion de sites web destiné à notre cliente, qui est une développeuse web en full stack. L'outil doit permettre de centraliser les sites web qu'elle gère, réduire le temps consacré à la maintenance et améliorer son efficacité globale. Le but serait de créer un outil capable de centraliser les sites web afin de réduire le temps que cela prend à ma cliente et faciliter son time management. Ce projet cherche à mettre la priorité sur l'efficacité.
+
+## Contexte
 
 La cliente travaille dans le domaine du web pour des petites (et très petites) entreprises. Elle est devellopeuse web en full stack et maitrise plusieurs langages de programmations ainsi que plusieurs frameworks. Elle se charge aussi du côté maintenance des sites web pour ses clients, et c'est cette dernière composante qui lui prend du temps. Afin de rendre la partie maintenance moins chronophage, la cliente a besoin d'un outil qui pourrait de préférence réduire et optimiser la maintenance des sites.
 
-Ce projet a pour but de créer un outil capable de centraliser les sites web afin de réduire le temps que cela prend à ma cliente et faciliter son time management. Ce projet cherche à mettre la priorité sur l'efficacité.
+## Prestataire
 
-L'utilisatrice est une personne qui a de la familiarité avec le domaine informatique.
+Moi Weili Zheng serai le prestataire de ce projet.
 
+## Public cible
+
+L'utilisateur de l'outil est ma cliente, c'est une professionnelle ayant une solide expérience dans le domaine de l'informatique. Il sera utilisé a des fins personnelles.
+
+## Les fonctions requises
 
 Concrètement, la cliente visualise le projet sous forme de dashboard et il doit avoir les fonctionnalités suivantes : 
 * L'outil doit pouvoir centraliser les sites web crées et les afficher sous forme de liste. 
