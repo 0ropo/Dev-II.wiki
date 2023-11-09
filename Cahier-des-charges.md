@@ -33,9 +33,30 @@ Description du produit : Lorsqu'un problème urgent survient sur un site, ma cli
 
 * ### Méthode d'intervention sur le site
 
-Description du produit : Ma cliente demande l'intégration d'une interface en ligne de commandes afin d'avoir divers informations sur le site tel que le temps de chargement de la page d'accueil ou les ports ouverts sur le serveur. Il faudrait aussi qu'elle puisse décider des infos à garder dans l'historique de performances et de disponibilités.
+Description du produit : Ma cliente demande l'intégration d'une interface en ligne de commandes afin d'effectuer divers test et avoir des informations sur le site tel que le temps de chargement de la page d'accueil ou les ports ouverts sur le serveur. Il faudrait aussi qu'elle puisse décider des infos à garder dans l'historique de performances et de disponibilités.(Elle souhaite avoir une option qui permet de désactiver les notifications selon ses préférences.)
 
 
 
 ## Contrainte(s)?
-* La base du programme doit être fait de préférence avec le langage python afin que ma cliente puisse effectuer la maintenance, le debug et l'amélioration de l'outil par elle-même
+* La base du programme doit être fait de préférence avec le langage Python afin que ma cliente puisse effectuer la maintenance, le debug et l'amélioration de l'outil par elle-même.
+
+## Plan budgétaire
+à confirmer avec Madame Durant
+
+## Gestion de projet
+
+### Modèle de developpement
+J'executerai le projet en adoptant une approche avec la méthode Agile. J'organiserai des meetings hebdomadaires les mardi avec ma cliente Madame Durant.
+
+### Plan de projet
+La deadline se situe à mi-décembre. Le projet sera mener durant 8 semaines :
+
+La première étape se portera sur l'analyse des besoins de Madame Durant et la conception de l'outil.
+La phase suivante se focalisera sur le développement du projet.
+Et je terminerai avec les tests et le déploiement de l'outil.
+
+L'étape 1 se fera sur 3 semaines, celle qui suit prendra 3 semaines aussi et les 2 semaines restantes seront consacrées aux tests.
+
+### MVP
+
+
