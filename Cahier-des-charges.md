@@ -59,4 +59,6 @@ L'étape 1 se fera sur 3 semaines, celle qui suit prendra 3 semaines aussi et le
 
 ### MVP
 
+Pour le MVP j'imagine une interface simple avec une ligne de commande fait en Python grâce au module argparse. L'interface graphique représentera la partie dashboard du projet. Les indicateurs d'états et de performances se feront sur l'interface graphique.
+
 
