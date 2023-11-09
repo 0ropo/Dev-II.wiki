@@ -19,12 +19,22 @@ L'utilisateur de l'outil sera ma cliente Madame Durant, c'est une professionnell
 ## Fonctionnalité du produit final
 
 Concrètement, ma cliente visualise le projet sous forme de dashboard et il doit avoir les fonctionnalités suivantes : 
-* L'outil doit pouvoir centraliser les sites web crées et les afficher sous forme de liste. 
-* Il doit aussi pouvoir afficher l'état de chaque site.
-* Il doit pouvoir indiquer si les sites sont fonctionnelles ainsi qu'un indice concernant les dysfonctionements.
-* Il doit pouvoir montrer les performances du site.
-* Si possible intégré un système de notification afin d'être à jour partout.
-* Permettre l'accès sur des moniteurs distincts avec des fonctions différentes et permettre de régler les problèmes du site via le terminal.
+* ### Affichage sous forme de liste
+Description du produit : L'outil doit pouvoir centraliser les sites web crées et les afficher sous forme de liste. 
+
+* ### Informations sur l'état ainsi que les performances des sites
+
+Description du produit : Ma cliente doit savoir l'état des sites qu'elle prend en charge et intervenir en cas de problème. Pour y parvenir il lui faudrait un indicateur de performance qui permet d'analyser l'origine des problèmes, c'est-à-dire ai niveau du front-end, back-end, du code ou au niveau du network(connectivité IP). Le(s) problème(s) doi(ven)t être mis en évidence grâce à un système d'indice.
+
+
+* ### Système d'alerte
+Description du produit : Lorsqu'un problème urgent survient sur un site, ma cliente doit pouvoir être avertie par SMS afin d'y remédier au plus vite. Sinon ils doivent apparaître sous forme de notifications sur son poste de travail principal.
+
+
+* ### Méthode d'intervention sur le site
+
+Description du produit : Ma cliente demande l'intégration d'une interface en ligne de commandes afin d'avoir divers informations sur le site tel que le temps de chargement de la page d'accueil ou les ports ouverts sur le serveur. Il faudrait aussi qu'elle puisse décider des infos à garder dans l'historique de performances et de disponibilités.
+
 
 
 ## Contrainte(s)?
